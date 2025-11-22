@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #ff0202;
+    background: linear-gradient(0deg, rgba(34, 26, 196, 1) 39%, rgba(45, 97, 253, 1) 10000%);
+    font-family: "Comic Neue", cursive;
+    font-weight: bolder;
+}
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    height: 90px;
+
+}
+
+.cabecalho h1 {
+    color: rgb(255, 255, 255);
+    text-shadow: 1px 3px 20px rgb(74, 186, 255);
+    padding-left: 20px;
+}
+
+.barra {
+    background-color: rgb(97, 181, 255);
+    height: 40px;
+    width: 2px;
+    box-shadow: 2px 1px 8px rgb(46, 157, 255);
+}
+
+.ul-cabecalho {
+    display: flex;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    gap: 30px;
+    list-style-type: none;
+    position: absolute;
+    left: 46%;
+    font-size: 1.7rem;
+    text-shadow: 5px 5px 5px rgb(74, 186, 255);
+    font-family: "Comic Neue", cursive;
+
+
+}
+
+.barra2 {
+    background-color: hsl(0, 0%, 100%);
+    width: 100%;
+    height: 2px;
+    box-shadow: 2px 5px 8px rgb(46, 157, 255);
+}
+
+.imagem {
+    position: absolute;
+    margin-top: 60px;
+    margin-left: 826px;
+    border: none;
+}
+
+
+.text-principal {
+    color: #ffff;
+    padding-top: 300px;
+    display: flex;
+    justify-content: center;
+}
+
+.gif {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-image: url(/img/Design\ sem\ nome\ \(4\).gif);
+
+}
+
+.botao1 {
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    background-color: #2f90f8;
+    color: #ffffff;
+    font-size: 1.4rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff, 0 0 60px #00eaff;
+    border: none;
+}
+
+.botao1:hover{
+    transform: scale(0.8);
+}
+
+.botao1:active {
+    transform: scale(0.9);
+}
+
+@keyframes aparecer {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+        filter: blur(4px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+    }
+}
+
+
+.cabecalho {
+    animation: aparecer 1.1s ease-out;
+}
+
+.text-principal {
+    animation: aparecer 2s ease-out;
+}
+
+.botao1 {
+    animation: aparecer 2.5s ease-out;
+}
+@media
